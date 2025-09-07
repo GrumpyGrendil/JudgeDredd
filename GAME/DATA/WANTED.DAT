@@ -1,0 +1,102 @@
+*F & L Name
+*|    |      Hit Points
+*|    |      |  Weapon
+*|    |      |  |  Armor (Not Used)
+*|    |      |  |  | OB
+*|    |      |  |  | |  DB
+*|    |      |  |  | |  |  Exp
+*|    |      |  |  | |  |  |    Reward
+*|    |      |  |  | |  |  |    |
+*V    V      V  V  V V  V  V    V
+Boris,Manley,25,16,0,75,85,1000,2500,999
+Manley screams out in pain, falling over and bleeding out.
+* L1: - 1-2.5k
+Darren,Gates,35,13,0,105,75,1000,500,999
+Gates screams out in pain, falling over and bleeding out.
+Bill,Martin,40,23,0,110,80,1800,500,999
+Martin drops to his knees, as you blow off his head.
+Alex,Lesken,35,11,0,90,70,2000,500,999
+Lesken knows this is the end as you finish him off!
+Jeff,Nickels,40,21,0,105,80,1300,500,999
+Nickels screams out in pain, falling over dead.
+* L2: 1.5-3k
+Tom,Lampton,45,24,0,105,100,1500,500,999
+Lampton can't get away, taking too many hits!
+Blake,Palmer,35,12,0,120,100,2000,500,999
+Palmer knows he's done. Turning, you pop him in the back.
+Marc,Myers,45,23,0,115,110,2400,500,999
+Myers tries to run, but takes too many hits!
+Ben,Wilson,30,14,0,100,105,3000,500,999
+Wilson gives it his all, only to bleed out in front of you.
+* L3: 2 - 3.5k
+Blade,Banks,45,23,0,150,135,3500,1000,999
+Banks takes all he can, hitting the ground hard.
+Jack,Wolf,45,14,0,160,145,2000,1000,999
+Wolf knows he's done. Giving you a clean shot, you pop him.
+Mick,Root,45,24,0,150,155,2500,1000,999
+Myers tries to run, but takes too many hits!
+Jamie,Jacobs,40,15,0,155,150,3000,1000,999
+Jacobs gives it his all, only to bleed out in front of you.
+* L4: 2.5 - 4k
+Seth,Able,50,24,0,165,140,3000,1000,999
+Able can't get away, so you finish what is left of him.
+Allen,Smith,45,15,0,170,150,4000,1000,999
+Smith is done for. You clean his clock before he knows it.
+Luke,Harris,45,23,0,175,150,2500,1000,999
+Harris tries to run, but takes too many hits!
+Steve,Murray,50,12,0,160,155,3000,1000,999
+Murray tries to fight back, only to bleed out.
+* L5: 3k - 4.5k
+Bob,Thomas,55,26,0,170,150,3500,1500,999
+Thomas takes too many hits, bleeding out all over the ground.
+Greg,Knight,55,16,0,180,150,3000,1500,999
+Knight tries to run, so you pop him in the back.
+Darrell,Stringer,50,25,0,174,165,4500,1500,999
+Stringer tries to run, but takes too many hits!
+Geno,Wynn,50,17,0,175,160,4000,1500,999
+Wynn gives it his all, only to bleed out in front of you.
+* L6: 3.5k - 5k
+Dirk,Kluge,55,15,0,195,180,4000,1500,999
+Kluge screams out in pain, falling over and bleeding out.
+Craig,Lane,55,26,0,190,180,4500,1500,999
+Lane's head come clean off. He falls to his death.
+Alex,Oak,55,17,0,195,180,5000,1500,999
+Oak knows this is the end as you finish him off!
+Pat,Slinger,60,25,0,200,170,3500,1500,999
+Slinger screams out in pain, falling over dead.
+* L7: 4k - 5.5k
+Steven,Leach,80,27,0,225,205,4500,2000,999
+Leach can't get away, taking too many hits!
+Cliff,Horner,85,17,0,220,205,5000,2000,999
+Horner knows he's done. Turning, you pop him in the back.
+Frank,Walker,85,18,0,225,205,4500,2000,999
+Walker tries to run, but takes too many hits!
+Don,Beger,90,15,0,220,195,4000,2000,999
+Beger gives it his all, only to bleed out in front of you.
+* L8: 4.5k - 6k
+Curtis,Gold,115,26,0,235,220,5000,2000,999
+Gold takes all he can, hitting the ground hard.
+Rick,Katz,105,15,0,240,220,4500,2000,999
+Katz knows he's done. Giving you a clean shot, you pop him.
+David,Tasker,115,28,0,245,225,5500,2000,999
+Tasker tries to run, but takes too many hits!
+Peter,Smalls,110,18,0,235,225,6000,2000,999
+Smalls gives it his all, only to bleed out in front of you.
+* L9: 5k - 6.5k
+Rob,Rogers,125,28,0,265,255,5500,2500,999
+Rogers can't get away, so you finish what is left of him.
+Paul,Sinclair,130,19,0,265,255,5000,2500,999
+Sinclair is done for. You clean his clock before he knows it.
+Jay,Young,130,28,0,260,245,6000,2500,999
+Young tries to run, but takes too many hits!
+Mike,Slussear,125,20,0,270,255,6500,2500,999
+Slussear tries to fight back, only to bleed out.
+* L10: 5.5k - 7.0k
+Dwight,Jones,105,29,0,280,265,6500,2500,999
+Jones takes too many hits, bleeding out all over the ground.
+Roscoe,LaBay,105,18,0,270,260,7000,2500,999
+LaBay tries to run, so you pop him in the back.
+Kevin,Singer,110,30,0,275,260,5500,2500,999
+Singer tries to run, but takes too many hits!
+Jason,Krust,100,20,0,280,265,7000,2500,999
+Krust gives it his all, only to bleed out in front of you.
