@@ -116,10 +116,10 @@ procedure drawHealExit;
   sgoto_xy(9,10);
   set_color(GV.colorText,0);
   swrite('The technician smiles to himself.');
-  sgoto_xy(9,11);
+  sgoto_xy(9,12);
   set_color(GV.colorSpeech,0);
   swrite('"You''re good. See you next time."');
-  drawPause(9,13);
+  drawPause(9,14);
  end;
 
 function healPlayer:boolean;
