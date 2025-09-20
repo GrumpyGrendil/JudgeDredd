@@ -15,8 +15,9 @@ Banking
 Healing
 
 To Do:
-PVP fighting
-Other places
+Spar With Judge (PVP) - Academy of Law
+Other places - Main Menu
+Buy Implants - Hospital
 More Events
 
 BBS Install (Synchronet):
