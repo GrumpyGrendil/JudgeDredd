@@ -5,6 +5,9 @@
 (*   Utility Module             *)
 (********************************)
 
+(* Error Log needs NetFileP.TPU *)
+(* netfilep.pas is found in LOCKING.ZIP in the ddplus71 package *)
+
 UNIT errolog;
 
 INTERFACE
