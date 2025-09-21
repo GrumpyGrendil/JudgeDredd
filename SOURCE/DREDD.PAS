@@ -1,6 +1,10 @@
 (* Star Law - Started 4/21/24 *)
 (* Judge Dredd - Started 4/14/25 *)
-{ game is not remembering CP.sectorLoc after loading }
+
+(* Things To Do: *)
+(* Other Places - Main Menu *)
+(* Spare With Judge (PVP) - Academy of Law *)
+(* Buy Implants - Hospital *)
 
 program dredd;
 
@@ -20,7 +24,7 @@ var
  outputString: string;
  exitChoice: boolean;
 begin;
- GV.compileDate:= '7/21/25';
+ GV.compileDate:= '9/21/25';
  GV.versionNum:= '1.0';
  GV.debug:= false;
  GV.drawDroids:= false;
