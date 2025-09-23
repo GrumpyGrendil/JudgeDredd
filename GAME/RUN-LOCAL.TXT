@@ -1,7 +1,0 @@
-Start DOSBox
-mount C C:\GAME
-C:\
-DREDD/l
-
-Note: /l = runs game locally
-
