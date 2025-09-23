@@ -1,0 +1,15 @@
+*Name       HP   OB   DB
+*|          |    |    |
+*V          V    V    V
+Quick Drone,0040,0090,0080,999               - 1 
+Mk.I Drone,0065,0130,105,999                 - 2
+Mk.II Drone,0090,0140,0125,999               - 3
+Guardian,0110,0160,0155,999                  - 4
+Seeker,0130,0180,0160,999                    - 5
+AI Drone,0150,0200,0190,999                  - 6
+Sonar Drone,0170,0220,0210,999               - 7
+Mk.III Drone,0190,0240,0225,999              - 8
+Mk.IV Drone,0210,0260,0250,999               - 9
+Quasar Drone,0230,0280,0265,999              - 10
+Pulsar Drone,0250,0300,0290,999              - 11 - Not Used
+Mk.V Drone,0300,0320,0305,999                - 12 - Not Used

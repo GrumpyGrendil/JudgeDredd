@@ -1,0 +1,55 @@
+Judge Dredd Documentation:
+
+Game Features:
+Maintenance: reset turns - heals players
+Combat: default 20 turns
+Event System: triggers randomly - chase criminal
+Wanted System: pays out extra cash
+Player Creation: checks names against all players and RSVNM.DAT
+Leveling: up to Level 10
+Buy and Sell Equipment: level specific
+End Game: player takes the Long Walk - name on High Score
+Delete Character: no waiting to create another character 
+High Score
+Banking
+Healing
+
+To Do:
+Spar With Judge (PVP) - Academy of Law
+Other places - Main Menu
+Buy Implants - Hospital
+More Events
+
+BBS Install (Synchronet):
+Rename the GAME folder to DREDD
+Move the DREDD folder to the XTRN folder for your BBS.
+
+SCFG Settings
+Name                       Judge Dredd
+Internal Code              JD
+Start-up Directory         ../xtrn/dredd
+Command Line               dredd /P%n
+Clean-up Command Line
+Execution Cost             None
+Access Requirements
+Execution Requirements
+Multiple Concurrent Users  No
+I/O Method                 FOSSIL or UART
+Native (32-bit) Executable No
+Use Shell to Execute       No
+Modify User Data           No
+Execute on Event           No
+Pause After Execution      No
+BBS Drop File Type         DOOR.SYS (52 lines) 
+Place Drop File In         Node Directory
+Time Options               Set as needed for your BBS
+
+For all command line parameters read the DDPLUS.DOC in ddplus71.zip
+ddplus71.zip: Door Driver Toolkit for Turbo Pascal 7.0
+
+Set Up:
+To change the registration information, edit REG.DAT in the DATA folder.
+To change games settings, like turns, edit JUDGE.CFG in the root folder.
+All players are stored in JUDGE.PLR.
+
+All supporting files are text based, so they can be edited in a text editor.
